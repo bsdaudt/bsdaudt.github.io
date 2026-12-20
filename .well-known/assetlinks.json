@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.bsdaudt.twa",
-        "sha256_cert_fingerprints": ["B5:AB:58:66:1E:C2:6D:DF:4D:BA:46:AF:2B:0A:B1:23:87:8A:7B:E2:AB:0E:A8:1F:93:FD:74:0F:EC:50:F9:24"]
+        "sha256_cert_fingerprints": ["BA:CF:C7:57:38:3B:E3:13:64:EF:19:B6:1D:16:51:06:46:CA:0F:7C:3D:35:4A:D1:23:F6:10:FB:32:89:12:D8"]
       }
     }]
